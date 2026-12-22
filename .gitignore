@@ -1,0 +1,16 @@
+# Build outputs
+build/
+*.apk
+*.idsig
+*.dex
+*.ap_
+
+# Backups & Editor files
+*.bak
+*.bak*
+*~
+.DS_Store
+
+# Keystores (nicht ins öffentliche Repo!)
+*.keystore
+*.jks
